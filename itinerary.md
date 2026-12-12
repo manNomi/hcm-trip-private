@@ -53,12 +53,13 @@
 | 11:55 전후 / **12:45** | 꾹각꽌에서 점심 | 호텔에서 GrabCar 탑승 약 20~30분에 호출 대기 5~10분. 10 Đặng Tất. 레몬그라스 두부 1, 타마린드 오징어 1, 밥 2. [꾹각꽌 지도](https://www.google.com/maps/search/?api=1&query=Cuc+Gach+Quan+10+Dang+Tat+Ho+Chi+Minh+City) |
 | 14:10 | 콩카페 떤딘점 | 꾹각꽌에서 도보 약 8~12분. 코코넛 커피를 마시며 핑크성당 전경을 봐요. [콩카페 지도](https://www.google.com/maps/search/?api=1&query=Cong+Caphe+Tan+Dinh+Ho+Chi+Minh+City) |
 | 15:00 | 떤딘 핑크성당 외관 | 카페에서 도보 약 2~4분. [핑크성당 지도](https://www.google.com/maps/search/?api=1&query=Tan+Dinh+Church+Ho+Chi+Minh+City) |
-| 15:45 / 선택 | 옥황사 | 핑크성당에서 도보 약 12~18분. 더우면 GrabCar 약 5~10분에 호출 대기를 더해요. [옥황사 지도](https://www.google.com/maps/search/?api=1&query=Jade+Emperor+Pagoda+73+Mai+Thi+Luu+Ho+Chi+Minh+City) |
-| 16:15~17:25 | 다카오 자유시간 | 쉬다가 17:25 전후 저녁 식당으로 출발해요. 옥황사 근처에서 꽌 넴까지 도보 약 12~18분. |
+| **15:20~16:05** | **Deeritage 빈티지 주얼리** | 18/4 Trần Quý Khoách. 핑크성당에서 도보 약 10분. 반지와 팔찌, 빈티지 시계를 직접 착용해 봐요. 안내 영업시간은 09:30~22:00이에요. [도보 길찾기](https://www.google.com/maps/dir/?api=1&origin=Tan+Dinh+Church+Ho+Chi+Minh+City&destination=Deeritage+Vintage+Jewelry+18%2F4+Tran+Quy+Khoach&travelmode=walking) / [매장 사진](https://hataraku-mama.info/deeritage-vintage-jewelry/) |
+| 16:30 전후 / 선택 | 옥황사 | 쇼핑을 제시간에 마쳤으면 들러요. 매장에서 도보로 약 20~25분을 잡아요. [옥황사 지도](https://www.google.com/maps/search/?api=1&query=Jade+Emperor+Pagoda+73+Mai+Thi+Luu+Ho+Chi+Minh+City) |
+| 17:10 또는 17:25 전후 | 꽌 넴으로 이동 | 떤딘에 남아 있으면 17:10 전후 먼저 출발하고 도보 약 25~30분을 잡아요. 옥황사 쪽에서 쉬었다면 17:25 전후 출발해요. 옥황사 근처에서 도보 약 12~18분. [Deeritage에서 꽌 넴 길찾기](https://www.google.com/maps/dir/?api=1&origin=Deeritage+Vintage+Jewelry+18%2F4+Tran+Quy+Khoach&destination=Quan+Nem+15E+Nguyen+Thi+Minh+Khai+Ho+Chi+Minh+City&travelmode=walking) |
 | **17:45** | 꽌 넴에서 저녁 | 15E Nguyễn Thị Minh Khai. 분짜 2, 게살 넴 1. [꽌 넴 지도](https://www.google.com/maps/search/?api=1&query=Quan+Nem+15E+Nguyen+Thi+Minh+Khai+Ho+Chi+Minh+City) |
 | 19:20~19:30 / **20:00** | 스완 스파 떤딘점 아로마 전신 60분 | 저녁 식당에서 GrabCar 호출. 탑승 후 약 10~20분을 잡고 19:50까지 도착해요. [스완 스파 지도](https://www.google.com/maps/search/?api=1&query=Swan+Spa+181A+Dien+Bien+Phu+Tan+Dinh+Ho+Chi+Minh+City) |
 
-**밀리면** 옥황사를 먼저 빼고 다카오 자유시간을 줄여요. 수영과 준비 시간에 여유를 두고, 17:45 저녁과 20:00 스완 예약을 우선해요.
+**밀리면** 옥황사를 먼저 빼고 Deeritage에서 꽌 넴으로 바로 이동해요. 수영과 준비 시간에 여유를 두고, 17:45 저녁과 20:00 스완 예약을 우선해요.
 
 ## 12/16 수요일 · 인민위원회 청사, 타오디엔과 숙소 이동
 

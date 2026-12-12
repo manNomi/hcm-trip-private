@@ -30,6 +30,7 @@
 | 12/15 | [콩카페 / 코코넛 커피](photos/cong-ca-phe-coconut-coffee.jpg) | [hataraku-mama.info](https://hataraku-mama.info/congcaphe-tandinh/) |
 | 12/15 | [핑크성당 / 길 건너 전경](photos/tan-dinh-church-street.jpg) | [Instagram @vietnamlocaladventures](https://www.instagram.com/p/CarnJeevY9S/) |
 | 12/15 | [핑크성당 / 정문](photos/tan-dinh-church-front.jpg) | [Instagram @lehatruc](https://kenh14.vn/4-nha-tho-tuyet-dep-cho-team-sai-gon-hot-hinh-song-ao-moi-tay-dip-giang-sinh-ru-hoi-ban-check-in-ngay-keo-lo-20191218185753832.chn) |
+| 12/15 | [Deeritage / 매장과 주얼리](photos/deeritage-vintage-jewelry.jpg) | [베트남 리얼 가이드](https://hataraku-mama.info/deeritage-vintage-jewelry/) |
 | 12/15 | [옥황사](photos/jade-emperor-pagoda.jpg) | [hello.hochiminhcity.gov.vn](https://hello.hochiminhcity.gov.vn/ko/discover/chua-ngoc-hoang) |
 | 12/15 | [꽌 넴 / 숯불 분짜](photos/quan-nem-bun-cha.jpg) | [Entree Kibbles](https://cavinteo.blogspot.com/2023/04/quan-nem-restaurant-crab-spring-roll-bun-cha-ho-chi-minh-city-vietnam.html) |
 | 12/15 | [꽌 넴 / 게살 넴](photos/quan-nem-crab-rolls.jpg) | [Entree Kibbles](https://cavinteo.blogspot.com/2023/04/quan-nem-restaurant-crab-spring-roll-bun-cha-ho-chi-minh-city-vietnam.html) |
