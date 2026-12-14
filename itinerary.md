@@ -25,24 +25,25 @@
 
 **밀리면** 커피 아파트는 외관 사진만 찍고 이동해요. 18:45 전후에도 호텔에 있으면 옥토로 바로 가요. 옥토 자리는 19:15까지 유지돼요. 저녁이 길어지면 박당 강변을 빼고 람늉으로 바로 가요. 첫날 마사지는 밤 전신 1회예요.
 
-## 12/14 월요일 · 통일궁, 파인아트 미술관과 워터버스
+## 12/14 월요일 · 점심, 통일궁, 파인아트 미술관과 응우옌짜이 쇼핑
 
 | 시각 | 일정 | 이동 및 할 일 |
 | --- | --- | --- |
-| 08:00~09:40 | 준비와 호텔 조식 | 08:00~09:00 준비, 09:00~09:40 조식과 모닝커피. |
-| 10:00 전후 | 통일궁 | 09:40~09:45 호텔 출발. GrabCar 탑승 후 약 8~15분. 전쟁박물관은 대체 코스예요. [통일궁 지도](https://www.google.com/maps/search/?api=1&query=Independence+Palace+135+Nam+Ky+Khoi+Nghia+Ho+Chi+Minh+City) |
-| 11:30~12:15 | 벤탄시장 | 통일궁에서 도보 약 9~15분. 시장 구경 후 12:15 전후 점심 식당으로 출발. [벤탄시장 지도](https://www.google.com/maps/search/?api=1&query=Ben+Thanh+Market+Ho+Chi+Minh+City) |
-| **12:25** | 벱 메 인 레탄톤에서 점심 | 시장에서 도보 약 5~8분. 반쎄오 1, 코코넛 볶음밥 1. [벱 메 인 지도](https://www.google.com/maps/search/?api=1&query=Bep+Me+In+136%2F9+Le+Thanh+Ton+Ho+Chi+Minh+City) |
-| 13:25 | 오끼오 미술관점 | 식당에서 도보 약 7~12분. 연유커피나 코코넛 커피. 미술관과 같은 주소예요. [오끼오 지도](https://www.google.com/maps/search/?api=1&query=Okkio+97A+Pho+Duc+Chinh+Ho+Chi+Minh+City) |
-| **13:45** | **파인아트 미술관 필수** | 오끼오에서 도보 약 1~3분. 베트남 회화와 나선형 계단, 노란 외벽을 둘러봐요. [파인아트 미술관 지도](https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Museum+of+Fine+Arts+97A+Pho+Duc+Chinh) |
-| 15:00~16:00 | 자유시간과 부두 이동 준비 | 미술관 근처에서 쉬어요. 16:00~16:05에 GrabCar 호출. 탑승 후 부두까지 약 10~20분을 예상하고 수속 여유를 남겨요. |
-| **16:40~16:45 / 17:10** | **박당 부두 수속 / 워터버스 출발** | 17:10 박당 출발 → 17:15 투티엠 도착. 2인 편도 발권 완료. 개인 보관한 모바일 티켓과 여권을 준비해요. [박당 부두 지도](https://www.google.com/maps/search/?api=1&query=Bach+Dang+Waterbus+Station+Ho+Chi+Minh+City) |
-| 17:15~18:10 | 투티엠 강변 | 부두에서 강변까지 도보 약 3~6분. 18:10 전후 GrabCar로 출발해요. 식당까지 차량 약 20~40분과 호출 대기 5~10분. [투티엠 → 식당](https://www.google.com/maps/dir/?api=1&origin=Thu+Thiem+Waterbus+Station+Ho+Chi+Minh+City&destination=Pizza+4P%27s+Hai+Ba+Trung+Ho+Chi+Minh+City&travelmode=driving) |
-| **19:30** | 피자 포피스 하이바쯩점에서 저녁 | 151A~151B Hai Bà Trưng. 부라타 피자 1, 게살 파스타 1. 20:35 전후 식당에서 나와요. [지점과 메뉴](https://pizza4ps.com/vn/location/935) |
-| 20:55 전후 | 카티낫 동코이점 | 91 Đồng Khởi. 식당에서 GrabCar 약 10~20분과 호출 대기. 차나 디저트를 골라요. 21:05 이후 도착하거나 밀리면 포장해요. [카티낫 지도](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) |
-| **21:30** | 람늉 전신 오일 마사지 60분 | 카티낫에서 도보 약 4~7분. 21:15 전후 출발해서 21:20~21:25 도착 목표. [람늉 지도](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City) |
+| 11:45~12:15 | 오 락 샤르네 → 벱 메 인 | Grab 호출과 골목 도보 시간을 포함해 30분을 잡아요. 벤탄시장은 일찍 도착했을 때만 잠깐 들러요. [벤탄시장 지도](https://www.google.com/maps/search/?api=1&query=Ben+Thanh+Market+Ho+Chi+Minh+City) |
+| **12:25~13:15** | **벱 메 인 레탄톤 점심 확정** | 136/9 Lê Thánh Tôn. 12:40까지 자리 유지. 반쎄오 1, 코코넛 볶음밥 1. [벱 메 인 지도](https://www.google.com/maps/search/?api=1&query=Bep+Me+In+136%2F9+Le+Thanh+Ton+Ho+Chi+Minh+City) |
+| 13:35~14:10 | 통일궁 빠르게 관람 | 식당에서 도보와 매표에 약 20분. 135 Nam Kỳ Khởi Nghĩa 입구에서 본관 위주로 봐요. [통일궁 지도](https://www.google.com/maps/search/?api=1&query=Independence+Palace+135+Nam+Ky+Khoi+Nghia+Ho+Chi+Minh+City) |
+| 14:35~14:50 | 오끼오 미술관점 | 통일궁에서 도보 또는 Grab 대기 포함 약 25분을 잡아요. 줄이 길면 커피는 포장해요. [오끼오 지도](https://www.google.com/maps/search/?api=1&query=Okkio+97A+Pho+Duc+Chinh+Ho+Chi+Minh+City) |
+| **14:55~15:55** | **파인아트 미술관 필수** | 카페에서 도보 1~3분. 베트남 회화와 나선형 계단, 노란 외벽을 둘러봐요. [파인아트 미술관 지도](https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Museum+of+Fine+Arts+97A+Pho+Duc+Chinh) |
+| 16:20~17:00 | [LSOUL](https://www.google.com/maps/search/?api=1&query=LSOUL+257B+Nguyen+Trai+Ho+Chi+Minh) | 257B Nguyễn Trãi. 15:55에 미술관에서 Grab을 불러 대기와 이동에 약 25분을 잡아요. |
+| 17:05~17:35 | [왓슨스 응우옌짜이점](https://www.google.com/maps/search/?api=1&query=Watsons+B55+Nguyen+Trai+Ho+Chi+Minh) | B55 Nguyễn Trãi. 매장 사이 도보 5분을 잡아요. |
+| 17:35~19:15 | 휴식 후 저녁 식당으로 | 18:15 전후 Grab을 호출해 퇴근길 정체에 대비해요. 예상 도착이 19:15를 넘으면 바로 이동해요. |
+| **19:30** | **피자 포피스 하이바쯩점 확정** | 151A~151B Hai Bà Trưng. 19:45까지 자리 유지. 부라타 피자 1, 게살 파스타 1. 20:35까지 계산해요. [지점과 메뉴](https://pizza4ps.com/vn/location/935) |
+| 20:55 전후 | 카티낫 동코이점 | 91 Đồng Khởi. 차량 10~20분에 대기 5~10분. 도착이 21:05를 넘기면 카페를 생략해요. [카티낫 지도](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) |
+| **21:30~22:30** | **람늉 전신 오일 마사지 확정** | 32 Đông Du. 카페에서 21:15 출발, 도보 4~7분. 21:20~21:25 도착 목표. 단독룸 2인 1,100,000동. [람늉 지도](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City) |
 
-**밀리면** 벤탄시장과 자유시간을 줄이고 오끼오는 포장해요. 파인아트 미술관과 워터버스를 우선해요. 배를 놓치면 박당 강변을 보고 18:10 전후 피자 포피스로 이동해요. 식사가 밀리면 카티낫을 건너뛰고 람늉으로 바로 가요.
+**워터버스를 타려면** 쇼핑 대신 16:00에 미술관에서 Grab을 불러요. 대기 5~10분과 차량 10~20분을 잡고 16:40~16:45까지 [박당 부두 지도](https://www.google.com/maps/search/?api=1&query=Bach+Dang+Waterbus+Station+Ho+Chi+Minh+City)에 도착해요. **17:10 박당 → 17:15 투티엠** 편도 2인 결제·발권 완료(총 30,000동). 모바일 티켓 원본과 여권을 챙겨요. 투티엠 강변 산책 후 18:05에 Grab을 불러요. 대기 5~10분, 차량 20~40분 예상. [투티엠 → 식당](https://www.google.com/maps/dir/?api=1&origin=Thu+Thiem+Waterbus+Station+Ho+Chi+Minh+City&destination=Pizza+4P%27s+Hai+Ba+Trung+Ho+Chi+Minh+City&travelmode=driving)
+
+**밀리면** 벤탄시장부터 빼고, 오후엔 왓슨스를 먼저 생략해요. 미술관과 확정 예약을 우선하고 저녁이 길어지면 람늉으로 직행해요.
 
 ## 12/15 화요일 · 수영, 떤딘과 스완 스파
 
