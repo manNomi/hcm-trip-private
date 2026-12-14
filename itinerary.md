@@ -35,14 +35,11 @@
 | 14:35~14:50 | 오끼오 미술관점 | 통일궁에서 도보 또는 Grab 대기 포함 약 25분을 잡아요. 줄이 길면 커피는 포장해요. [오끼오 지도](https://www.google.com/maps/search/?api=1&query=Okkio+97A+Pho+Duc+Chinh+Ho+Chi+Minh+City) |
 | **14:55~15:55** | **파인아트 미술관 필수** | 카페에서 도보 1~3분. 베트남 회화와 나선형 계단, 노란 외벽을 둘러봐요. [파인아트 미술관 지도](https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Museum+of+Fine+Arts+97A+Pho+Duc+Chinh) |
 | 16:20~17:00 | [LSOUL](https://www.google.com/maps/search/?api=1&query=LSOUL+257B+Nguyen+Trai+Ho+Chi+Minh) | 257B Nguyễn Trãi. 15:55에 미술관에서 Grab을 불러 대기와 이동에 약 25분을 잡아요. |
-| 17:05~17:35 | [왓슨스 응우옌짜이점](https://www.google.com/maps/search/?api=1&query=Watsons+B55+Nguyen+Trai+Ho+Chi+Minh) | B55 Nguyễn Trãi. 매장 사이 도보 5분을 잡아요. |
-| 17:35~19:15 | 휴식 후 저녁 식당으로 | 18:15 전후 Grab을 호출해 퇴근길 정체에 대비해요. 예상 도착이 19:15를 넘으면 바로 이동해요. |
-| **19:30** | **피자 포피스 하이바쯩점 확정** | 151A~151B Hai Bà Trưng. 19:45까지 자리 유지. 부라타 피자 1, 게살 파스타 1. 20:35까지 계산해요. [지점과 메뉴](https://pizza4ps.com/vn/location/935) |
-| 20:55 전후 | 카티낫 동코이점 | 91 Đồng Khởi. 차량 10~20분에 대기 5~10분. 도착이 21:05를 넘기면 카페를 생략해요. [카티낫 지도](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) |
-| **21:30~22:30** | **람늉 전신 오일 마사지 확정** | 32 Đông Du. 카페에서 21:15 출발, 도보 4~7분. 21:20~21:25 도착 목표. 단독룸 2인 1,100,000동. [람늉 지도](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City) |
-
-**워터버스를 타려면** 쇼핑 대신 16:00에 미술관에서 Grab을 불러요. 대기 5~10분과 차량 10~20분을 잡고 16:40~16:45까지 [박당 부두 지도](https://www.google.com/maps/search/?api=1&query=Bach+Dang+Waterbus+Station+Ho+Chi+Minh+City)에 도착해요. **17:10 박당 → 17:15 투티엠** 편도 2인 결제·발권 완료(총 30,000동). 모바일 티켓 원본과 여권을 챙겨요. 투티엠 강변 산책 후 18:05에 Grab을 불러요. 대기 5~10분, 차량 20~40분 예상. [투티엠 → 식당](https://www.google.com/maps/dir/?api=1&origin=Thu+Thiem+Waterbus+Station+Ho+Chi+Minh+City&destination=Pizza+4P%27s+Hai+Ba+Trung+Ho+Chi+Minh+City&travelmode=driving)
-
+| 17:05~17:20 | [왓슨스](https://www.google.com/maps/search/?api=1&query=10.7640363,106.6872116) | B55 Nguyễn Trãi. 도보 5분. 17:20에 Grab 호출. 늦으면 생략해요. |
+| 17:50~18:45 | [XÈO Restaurant](https://www.xeorestaurant.com/en) 저녁 · 현장 방문 | 44 Đặng Thị Nhu. 소고기 쌀국수와 생춘권, 생선조림을 나눠요. 피자 포피스는 취소 요청 발송 후 답변 대기 중이에요. |
+| 18:45 출발 / 19:20 도착 목표 | 박당 부두 | Grab 대기 포함 35분을 잡아요. 야간권을 샀다면 모바일 티켓 원본과 여권을 준비해요. |
+| **19:50~19:55 후보** | [박당 → 투티엠](https://saigonwaterbus.com/dat-ve-truc-tuyen) · **미발권** | 2인 30,000동 별도 구매 필요. 기존 17:10~17:15 편도 2인 발권 완료, 교환·환불 불가. 야간권이 없으면 박당 강변 산책 후 카페로 가요. |
+| 20:05 출발 / 20:45 전후 | [카티낫 동코이점](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) | 투티엠에서 Grab 호출과 이동에 25~50분을 잡아요. 21:05를 넘길 것 같으면 람늉으로 직행해요. |
 **밀리면** 벤탄시장부터 빼고, 오후엔 왓슨스를 먼저 생략해요. 미술관과 확정 예약을 우선하고 저녁이 길어지면 람늉으로 직행해요.
 
 ## 12/15 화요일 · 수영, 떤딘과 스완 스파
