@@ -35,14 +35,15 @@
 | 14:35~14:50 | 오끼오 미술관점 | 통일궁에서 도보 또는 Grab 대기 포함 약 25분을 잡아요. 줄이 길면 커피는 포장해요. [오끼오 지도](https://www.google.com/maps/search/?api=1&query=Okkio+97A+Pho+Duc+Chinh+Ho+Chi+Minh+City) |
 | **14:55~15:55** | **파인아트 미술관 필수** | 카페에서 도보 1~3분. 베트남 회화와 나선형 계단, 노란 외벽을 둘러봐요. [파인아트 미술관 지도](https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Museum+of+Fine+Arts+97A+Pho+Duc+Chinh) |
 | 16:20~17:00 | [LSOUL](https://www.google.com/maps/search/?api=1&query=LSOUL+257B+Nguyen+Trai+Ho+Chi+Minh) | 257B Nguyễn Trãi. 15:55에 미술관에서 Grab을 불러 대기와 이동에 약 25분을 잡아요. |
-| 17:05~17:30 | [왓슨스](https://www.google.com/maps/search/?api=1&query=10.7640363,106.6872116) | 도보 5분. B55 Nguyễn Trãi에서 무거운 물건을 마지막으로 사요. 월요일은 22:30 마감이라 마사지 후에는 방문하기 어려워요. |
-| 17:30~18:10 | 오 락 샤르네에 짐 두기 | 왓슨스에서 바로 Grab을 불러요. 대기와 이동에 30분, 짐 두는 데 10분 예상. |
-| 18:35~19:25 | [XÈO Restaurant](https://www.xeorestaurant.com/en) 저녁 · 현장 방문 | 호텔에서 이동 25분 예상. 44 Đặng Thị Nhu. 소고기 쌀국수와 생춘권, 생선조림을 나눠요. 피자 포피스는 취소 요청 발송 후 답변 대기 중이에요. |
-| 19:45~20:15 | [박당 강변 야경](https://www.google.com/maps/search/?api=1&query=Bach+Dang+Wharf+Ho+Chi+Minh) | 식당에서 이동 20분 예상. 1군 강변을 걸어요. 기존 17:10 박당 → 17:15 투티엠 2인 편도는 발권 완료 상태로 일정에서 제외해요. 야간편은 구매하지 않았어요. |
-| 20:30~21:10 | [카티낫 동코이점](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) | 91 Đồng Khởi. 강변에서 도보 15분을 잡아요. 늦으면 람늉으로 직행해요. |
-| **21:30~22:30** | **람늉 전신 오일 마사지 확정** | 32 Đông Du. 카페에서 21:10 출발, 도보 4~7분. 21:20~21:25 도착 목표. 단독룸 2인 1,100,000동. [람늉 지도](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City) |
+| 17:05~17:25 | [왓슨스](https://www.google.com/maps/search/?api=1&query=10.7640363,106.6872116) | 도보 5분. B55 Nguyễn Trãi에서 무거운 물건을 마지막으로 사요. |
+| 17:25~18:00 | 오 락 샤르네에 짐 두기 | 바로 Grab 호출. 대기와 이동 25분, 짐 두기 10분 예상. |
+| 18:20~19:05 | [XÈO Restaurant](https://www.xeorestaurant.com/en) · 현장 방문 | 44 Đặng Thị Nhu. 소고기 쌀국수와 생춘권. 대기 시 간단히 먹고 19:05 출발해요. 피자 포피스 취소 요청은 답변 대기 중이에요. |
+| 19:05~19:35 | [박당 부두](https://www.google.com/maps/search/?api=1&query=Saigon+Waterbus+Bach+Dang+10B+Ton+Duc+Thang) | 19:30 도착 목표. 출발 최소 15분 전 수속. 야간편 모바일 표와 여권을 챙겨요. |
+| **19:50~20:12** | 박당 → [빈안](https://www.google.com/maps/search/?api=1&query=Ben+Tau+Binh+An+Duong+So+21+Ho+Chi+Minh) · **예매 진행 중, 미발권** | 편도 2인 30,000동. 기존 17:10 투티엠행 표는 발권 완료 상태로 일정에서 제외. 야간편에 사용할 수 없어요. |
+| 20:12~21:20 | 빈안에서 람늉 직행 | 내리자마자 Grab 호출. 승차 대기와 이동에 68분 여유. 저녁 카페는 생략해요. |
+| **21:30~22:30** | **람늉 전신 오일 마사지 확정** | [32 Đông Du](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City). 단독룸 2인 1,100,000동. |
 
-**밀리면** 벤탄시장과 강변 산책부터 줄여요. 미술관과 확정 예약을 우선해요.
+**밀리면** 쇼핑을 줄여요. 야간권을 사지 못하거나 배를 놓치면 박당 강변을 산책한 뒤 람늉으로 가요.
 
 ## 12/15 화요일 · 수영, 떤딘과 스완 스파
 
