@@ -40,4 +40,55 @@
 | 18:35~19:25 | [XÈO Restaurant](https://www.xeorestaurant.com/en) 저녁 · 현장 방문 | 호텔에서 이동 25분 예상. 44 Đặng Thị Nhu. 소고기 쌀국수와 생춘권, 생선조림을 나눠요. 피자 포피스는 취소 요청 발송 후 답변 대기 중이에요. |
 | 19:45~20:15 | [박당 강변 야경](https://www.google.com/maps/search/?api=1&query=Bach+Dang+Wharf+Ho+Chi+Minh) | 식당에서 이동 20분 예상. 1군 강변을 걸어요. 기존 17:10 박당 → 17:15 투티엠 2인 편도는 발권 완료 상태로 일정에서 제외해요. 야간편은 구매하지 않았어요. |
 | 20:30~21:10 | [카티낫 동코이점](https://www.google.com/maps/search/?api=1&query=Katinat+91+Dong+Khoi+Ho+Chi+Minh+City) | 91 Đồng Khởi. 강변에서 도보 15분을 잡아요. 늦으면 람늉으로 직행해요. |
+| **21:30~22:30** | **람늉 전신 오일 마사지 확정** | 32 Đông Du. 카페에서 21:10 출발, 도보 4~7분. 21:20~21:25 도착 목표. 단독룸 2인 1,100,000동. [람늉 지도](https://www.google.com/maps/search/?api=1&query=Lam+Nhung+Spa+32+Dong+Du+Ho+Chi+Minh+City) |
 
+**밀리면** 벤탄시장과 강변 산책부터 줄여요. 미술관과 확정 예약을 우선해요.
+
+## 12/15 화요일 · 수영, 떤딘과 스완 스파
+
+| 시각 | 일정 | 이동 및 할 일 |
+| --- | --- | --- |
+| 07:45~09:10 | 준비와 호텔 조식 | 07:45~08:30 준비. 08:30~09:10 조식과 모닝커피. |
+| 09:20~11:50 | 옥상 수영장과 준비 | 09:20~10:20 수영과 선베드 휴식. 10:20~11:50 객실에서 준비해요. |
+| 11:55 전후 / **12:45** | 꾹각꽌에서 점심 | 호텔에서 GrabCar 탑승 약 20~30분에 호출 대기 5~10분. 10 Đặng Tất. 레몬그라스 두부 1, 타마린드 오징어 1, 밥 2. [꾹각꽌 지도](https://www.google.com/maps/search/?api=1&query=Cuc+Gach+Quan+10+Dang+Tat+Ho+Chi+Minh+City) |
+| 14:10 | 콩카페 떤딘점 | 꾹각꽌에서 도보 약 8~12분. 코코넛 커피를 마시며 핑크성당 전경을 봐요. [콩카페 지도](https://www.google.com/maps/search/?api=1&query=Cong+Caphe+Tan+Dinh+Ho+Chi+Minh+City) |
+| 15:00 | 떤딘 핑크성당 외관 | 카페에서 도보 약 2~4분. [핑크성당 지도](https://www.google.com/maps/search/?api=1&query=Tan+Dinh+Church+Ho+Chi+Minh+City) |
+| **15:20~16:05** | **Deeritage 빈티지 주얼리** | 18/4 Trần Quý Khoách. 핑크성당에서 도보 약 10분. 반지와 팔찌, 빈티지 시계를 직접 착용해 봐요. 안내 영업시간은 09:30~22:00이에요. [도보 길찾기](https://www.google.com/maps/dir/?api=1&origin=Tan+Dinh+Church+Ho+Chi+Minh+City&destination=Deeritage+Vintage+Jewelry+18%2F4+Tran+Quy+Khoach&travelmode=walking) / [매장 사진](https://hataraku-mama.info/deeritage-vintage-jewelry/) |
+| 16:30 전후 / 선택 | 옥황사 | 쇼핑을 제시간에 마쳤으면 들러요. 매장에서 도보로 약 20~25분을 잡아요. [옥황사 지도](https://www.google.com/maps/search/?api=1&query=Jade+Emperor+Pagoda+73+Mai+Thi+Luu+Ho+Chi+Minh+City) |
+| 17:10 또는 17:25 전후 | 꽌 넴으로 이동 | 떤딘에 남아 있으면 17:10 전후 먼저 출발하고 도보 약 25~30분을 잡아요. 옥황사 쪽에서 쉬었다면 17:25 전후 출발해요. 옥황사 근처에서 도보 약 12~18분. [Deeritage에서 꽌 넴 길찾기](https://www.google.com/maps/dir/?api=1&origin=Deeritage+Vintage+Jewelry+18%2F4+Tran+Quy+Khoach&destination=Quan+Nem+15E+Nguyen+Thi+Minh+Khai+Ho+Chi+Minh+City&travelmode=walking) |
+| **17:45** | 꽌 넴에서 저녁 | 15E Nguyễn Thị Minh Khai. 분짜 2, 게살 넴 1. [꽌 넴 지도](https://www.google.com/maps/search/?api=1&query=Quan+Nem+15E+Nguyen+Thi+Minh+Khai+Ho+Chi+Minh+City) |
+| 19:20~19:30 / **20:00** | 스완 스파 떤딘점 아로마 전신 60분 | 저녁 식당에서 GrabCar 호출. 탑승 후 약 10~20분을 잡고 19:50까지 도착해요. [스완 스파 지도](https://www.google.com/maps/search/?api=1&query=Swan+Spa+181A+Dien+Bien+Phu+Tan+Dinh+Ho+Chi+Minh+City) |
+
+**밀리면** 옥황사를 먼저 빼고 Deeritage에서 꽌 넴으로 바로 이동해요. 수영과 준비 시간에 여유를 두고, 17:45 저녁과 20:00 스완 예약을 우선해요.
+
+## 12/16 수요일 · 인민위원회 청사, 타오디엔과 숙소 이동
+
+| 시각 | 일정 | 이동 및 할 일 |
+| --- | --- | --- |
+| 07:45~09:25 | 준비와 호텔 조식 | 07:45~08:40 준비. 08:40~09:20 조식과 모닝커피. 09:25부터 VN402 온라인 체크인을 확인해요. [베트남항공 온라인 체크인](https://www.vietnamairlines.com/vn/en/travel-information/check-in/online-check-in) |
+| **09:50 전후** | **호치민 인민위원회 청사 필수** | 09:40쯤 호텔 출발 후 도보 약 8~12분. 응우옌후에 광장에서 청사 외관을 봐요. [청사 지도](https://www.google.com/maps/search/?api=1&query=Ho+Chi+Minh+City+Hall+86+Le+Thanh+Ton) |
+| 10:10 전후 | 오페라하우스, 중앙우체국, 책거리 | 청사→오페라하우스 4~6분 → 중앙우체국 8~12분 → 책거리 1~3분 도보. 호텔에 10:50쯤 돌아가요. [오페라하우스](https://www.google.com/maps/search/?api=1&query=Saigon+Opera+House+Ho+Chi+Minh+City) / [중앙우체국과 책거리](https://www.google.com/maps/search/?api=1&query=Nguyen+Van+Binh+Book+Street+Ho+Chi+Minh+City) |
+| 10:50~11:15 | 오 락 샤르네 체크아웃 | 체크아웃 마감 12:00. 전날 밤에 짐을 정리하고, 당일 맡길 위치와 수령 시간을 확인해요. |
+| 11:15 전후 또는 11:35~11:45 | 짐 두고 타오디엔으로 | **피데스 정오 보관 승인과 로비 위치가 확인되고 11:15쯤 출발 가능할 때** 오 락→빈홈 GrabCar 15~30분, 보관 10~15분, 빈홈→타오디엔 GrabCar 15~25분. **보관 답변이 없거나 출발이 11:20을 넘으면** 오 락에 맡기고 11:35~11:45에 타오디엔 직행. 차량 25~40분. 각 호출 대기는 별도예요. [빈홈 센트럴파크 지도](https://www.google.com/maps/search/?api=1&query=Vinhomes+Central+Park+Ho+Chi+Minh+City) |
+| 12:45 또는 13:00 | 꽌부이 가든 점심 | 55A Ngô Quang Huy. 메일 답변 대기 중이므로 입장 가능 여부 확인. 포멜로 샐러드 1, 돼지고기 조림 1, 밥 2. 만석이면 근처에서 빠르게 점심을 먹어요. [꽌부이 가든 지도](https://www.google.com/maps/search/?api=1&query=Quan+Bui+Garden+55A+Ngo+Quang+Huy+Thao+Dien) |
+| 13:50 | 덴다우와 02 Commons | 식당에서 도보 약 6~11분. 정원 카페와 편집숍. 14:10~14:15쯤 만다린으로 출발. [02 Commons 지도](https://www.google.com/maps/search/?api=1&query=02+Commons+2+Tran+Ngoc+Dien+Thao+Dien) |
+| **14:35** | 만다린 스파 발마사지 30분 | 덴다우에서 도보 약 8~15분. 2인 확정. 현장에서 좌식으로 진행되는지 확인해요. [만다린 지도](https://www.google.com/maps/search/?api=1&query=Mandarin+Spa+12+Thao+Dien+Ho+Chi+Minh+City) |
+| 15:20~17:45 | 칠랄라와 타오디엔 자유시간 | 만다린에서 칠랄라까지 도보 약 7~12분. 전시가 열리면 15~20분 관람. Bakes는 시간 여유가 있을 때 들러요. [칠랄라 지도](https://www.google.com/maps/search/?api=1&query=Chillala+House+of+Art+Thao+Dien+Ho+Chi+Minh+City) / [Bakes 지도](https://www.google.com/maps/search/?api=1&query=Bakes+Thao+Dien+Ho+Chi+Minh+City) |
+| 18:00 | ZAO Saigon 저녁 | 81 Quốc Hương. 공식 양식 접수 상태. 17:45 전후 출발해서 테이블을 확인해요. 닭날개 1, 황새치 뱃살 1, 반봇록 선택. [ZAO 지도](https://www.google.com/maps/search/?api=1&query=ZAO+Saigon+81+Quoc+Huong+Thao+Dien) |
+| 19:15~19:50 | 빙빙 타오디엔 | ZAO 옆 79 Quốc Hương이라 도보 약 1~3분. 딸기나 망고 빙수 하나를 나눠요. [빙빙 지도](https://www.google.com/maps/search/?api=1&query=BingBing+79+Quoc+Huong+Thao+Dien) |
+| 20:00 후보 | 진저 스파 전신 오일 60분 | 89 Quốc Hương. 빙빙에서 같은 거리로 도보 약 2~5분. **샵 확정과 빈홈 짐 보관·늦은 입실이 확인됐을 때** 진행해요. [진저 스파 지도](https://www.google.com/maps/search/?api=1&query=Ginger+Spa+89+Quoc+Huong+Thao+Dien) |
+| 20:00 또는 21:10쯤 출발 | 피데스 체크인과 공항차 준비 | 진저에 가고 피데스에 짐을 맡겼으면 21:10 전후 출발해 21:30~21:50 도착 예상. 전신 일정이 없으면 20:00 전후 이동해요. 오 락에 짐이 있으면 타오디엔→오 락 차량 25~40분과 호출 대기, 짐 수령 10~15분, 오 락→피데스 15~30분과 호출 대기를 잡아요. 타워와 로비를 호스트에게 확인하고 다음 날 05:30 차량을 준비해요. [피데스 지도 검색](https://www.google.com/maps/search/?api=1&query=Fides+Urban+Residence+Vinhomes+Central+Park+Ho+Chi+Minh+City) |
+
+**밀리면** 오전에는 우체국이나 책거리 체류를 줄이고 청사는 들러요. 오후에는 칠랄라와 Bakes부터 빼요. 짐을 오 락에서 다시 찾아야 하거나 진저가 미확정이면 빙빙 이후 숙소 이동을 우선해요.
+
+## 12/17 목요일 · 체크아웃과 귀국
+
+| 시각 | 일정 | 이동 및 할 일 |
+| --- | --- | --- |
+| 04:15~05:10 베트남 | 준비와 피데스 체크아웃 | 전날 안내받은 방식으로 키나 출입카드를 반납해요. 객실에서 로비까지 10~20분을 잡아요. 보증금이 있으면 반환 방법을 전날 확인해요. |
+| **05:30 베트남** | GrabCar로 떤선녓 국제선 T2 출발 | 호스트 확인을 받은 타워 로비나 지정 승차 지점에서 탑승. 차량 약 25~45분. [떤선녓 국제선 T2 출국장](https://www.google.com/maps/search/?api=1&query=Tan+Son+Nhat+International+Airport+Terminal+2+International+Departures) |
+| 06:25 전후 베트남 | T2 도착 목표 | 수하물 위탁과 출국심사, 보안검색 후 게이트를 확인해요. 시간이 남으면 탑승구 근처에서 샌드위치와 커피. |
+| **09:25 베트남 → 16:25 한국** | **베트남항공 VN402** | 호치민 T2 출발 → 인천 T1 도착. 비행 약 5시간. |
+| 입국 수속 후 한국 | 귀가 | 수하물을 찾아 6016번 또는 6600번 시간표를 확인해요. [인천공항 버스 안내](https://www.airport.kr/ap_ko/989/subview.do) |
+
+**밀리면** 공항 카페를 빼고 탑승구로 바로 가요.
